@@ -14,25 +14,25 @@ x install kitty
 
 ## Code insight
 
-Total: **367,899** lines of code across **1058** files in the top 5 languages.
+Total: **368,595** lines of code across **1058** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 105,305 | 6,492 | 15,203 | 291 |
-| Go | 93,981 | 4,855 | 7,847 | 429 |
-| C | 91,406 | 8,030 | 8,902 | 150 |
-| CHeader | 39,786 | 9,542 | 2,872 | 116 |
-| ReStructuredText | 16,640 | 0 | 6,623 | 72 |
+| Python | 105,769 | 6,545 | 15,247 | 291 |
+| Go | 94,083 | 4,873 | 7,853 | 429 |
+| C | 91,443 | 8,042 | 8,904 | 150 |
+| CHeader | 39,799 | 9,550 | 2,873 | 116 |
+| ReStructuredText | 16,676 | 0 | 6,632 | 72 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.5 / 10**
+Overall score: **6.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 6/20 approved changesets -- score normalized to 3
-- **Security-Policy** (4/10) — security policy file detected
+- **Code-Review** (1/10) — Found 3/25 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Security-Policy** (4/10) — security policy file detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly` (2026-11-23)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 35,916 · **Forks**: 1,633 · **Open issues**: 7,225 · **Contributors**: 486
+- **Stars**: 35,937 · **Forks**: 1,636 · **Open issues**: 7,230 · **Contributors**: 489
 
 ## Totals (cumulative)
 
-- **Releases**: 149 · **Merged PRs**: 1709 · **Open PRs**: 4 · **Closed issues**: 7220 · **Open issues**: 5 · **Commits**: 20396
+- **Releases**: 149 · **Merged PRs**: 1715 · **Open PRs**: 4 · **Closed issues**: 7224 · **Open issues**: 6 · **Commits**: 20428
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 65 | 1 | 68 | 2 | 483 |
-| last60d | 2026-10-01 | 4 | 139 | 1 | 145 | 2 | 960 |
-| 90d | 2026-09-01 | 6 | 193 | 2 | 212 | 3 | 1227 |
-| last180d | 2026-06-03 | 12 | 311 | 4 | 354 | 3 | 2068 |
-| 360d | 2025-12-05 | 18 | 520 | 4 | 746 | 3 | 3662 |
-| last720d | 2024-12-10 | 32 | 653 | 4 | 1493 | 4 | 5562 |
+| 30d | 2026-11-01 | 3 | 70 | 1 | 71 | 3 | 515 |
+| last60d | 2026-10-02 | 3 | 143 | 1 | 145 | 3 | 992 |
+| 90d | 2026-09-02 | 6 | 199 | 2 | 216 | 4 | 1259 |
+| last180d | 2026-06-04 | 12 | 316 | 4 | 356 | 4 | 2100 |
+| 360d | 2025-12-06 | 18 | 526 | 4 | 749 | 4 | 3694 |
+| last720d | 2024-12-11 | 32 | 659 | 4 | 1497 | 5 | 5593 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for kitty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:10:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:26:53Z._
